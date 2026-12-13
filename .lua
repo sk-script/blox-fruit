@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://paste.fe4r.click/raw/bce53015-1c27-48de-bb75-457098c1313d"))()
+loadstring(game:HttpGet("https://paste.fe4r.click/raw/7c2eb7da-2ed5-4321-8614-b85567872b02"))()
